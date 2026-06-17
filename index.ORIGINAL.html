@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <title>Allan Roger – Portafolio Creativo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+</head>
+<body>
+     <!-- Tela de Introdução -->
+    <div class="intro">
+      <video autoplay muted playsinline preload="none" class="intro-video">
+  <source src="img/nuvens.webm" type="video/webm">
+  <source src="img/nuvens.mp4" type="video/mp4">
+  Seu navegador não suporta vídeos.
+</video>
+        <div class="intro-text">
+            <span id="changing-word"></span>
+        </div>
+    </div>
+    <header>
+        <!-- 🔹 Menu para telas grandes -->
+        <nav class="nav-menu-desktop">
+            <a href="#sobre-mi">SOBRE MÍ</a>
+            <a href="#trabalhos">PORTAFOLIO</a>
+            <a href="#contato">CONTACTO</a>
+        </nav>
+    
+        <!-- 🔹 Botão do menu hambúrguer -->
+        <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    
+        <!-- 🔹 Menu para telas pequenas -->
+        <nav class="nav-menu-mobile">
+          <a href="#sobre-mi">SOBRE MÍ</a>
+            <a href="#trabalhos">PORTAFOLIO</a>
+            <a href="#contato">CONTACTO</a>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="/img/Recurso 3cloud.png" alt="Nuvem" class="cloud">
+        <img src="img/assinatura.svg" alt="Assinatura" class="signature">
+        <div class="content">
+            <h1>UX/UI Developer</h1>
+            <p>Mi diseño conecta lo humano y lo digital, así como el cielo y la ciudad.</p>
+        </div>
+    </section>
+
+    <!-- Botão flutuante para voltar ao topo -->
+<button id="back-to-top" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+
+    <!-- Sobre Mi -->
+    <section class="sobre-mi" id="sobre-mi">
+        <div class="scrolling-text">
+            <p>SOBRE MÍ · SOBRE MÍ · SOBRE MÍ · SOBRE MÍ · SOBRE MÍ · SOBRE MÍ · SOBRE MÍ</p>
+        </div>
+        <div class="text">
+            <h3>Apasionado por el diseño y movido por la curiosidad.</h3>
+            <p>¡Hola! Soy Allan Roger, diseñador especializado en UX/UI, front-end y motion graphics. Mi trayectoria comenzó con la fotografía, donde busco eternizar esos momentos en los que miramos al cielo y pensamos: "¡Qué bonito!". Esta conexión entre el cielo y la ciudad refleja mi manera de ver el mundo: sencilla, pero llena de significado.
+              Siempre he sentido curiosidad por el comportamiento humano y la forma en que las personas interactúan con el entorno que les rodea. Este interés me acercó a la neurociencia y al diseño centrado en el usuario, áreas que me inspiran a crear experiencias más empáticas e intuitivas.
+              Antes de entrar en el mundo del diseño, trabajé durante unos siete años como gerente de tienda, donde desarrollé habilidades esenciales como la comunicación, el liderazgo y el trabajo en equipo. Esta experiencia me enseñó a escuchar, entender necesidades y buscar soluciones prácticas — competencias que hoy aplico en mis proyectos de diseño.
+              Actualmente, combino creatividad, técnica y sensibilidad para transformar ideas en soluciones visuales que no solo funcionan, sino que también emocionan.</p>
+              <div class="social-links">
+                <a href="https://rogerhaze.com" target="_blank" class="social-link">
+                    <i class="fas fa-camera"></i>
+                    <span>ROGERHAZE.COM</span>
+                </a>
+                <a href="https://www.linkedin.com/in/allanrogerdefariasleite/" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>        
+            </div>
+            <div class="scroll-gallery">
+        <div class="gallery">
+          <img src="/img/foto 1.JPG" alt="Foto 1" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 2.JPG" alt="Foto 2" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 3.JPG" alt="Foto 3" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 4.JPG" alt="Foto 4" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 5.JPG" alt="Foto 5" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 6.JPG" alt="Foto 6" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+          <img src="/img/foto 7.JPG" alt="Foto 7" class="gallery-img" loading="lazy" decoding="async" onclick="openLightbox(this)">
+      </div>
+    </div>
+    </section>
+
+    <!-- Trabalhos -->
+    <!-- Sección "Portafolio" temporalmente ajustada -->
+<section class="trabalhos" id="trabalhos">
+  <div class="scrolling-text">
+    <p>Portafolio · Portafolio · Portafolio · Portafolio · Portafolio · Portafolio · Portafolio</p>
+  </div>
+
+  <div class="container text-center my-5">
+    <!-- Logo de What2Do -->
+    <img src="img/logowhat2do.png" alt="What2Do Logo" class="w2d-logo mb-4">
+
+    <!-- Mensaje visível -->
+    <p class="text-light fs-5">
+      Actualmente formo parte del equipo de 
+      <a href="https://www.linkedin.com/company/what2do-es/" target="_blank" class="text-primary text-decoration-underline">What2Do (W2D)</a>, 
+      una startup innovadora de RRHH, como <strong>Brand Designer</strong>. 
+      Me encargo de crear y consolidar toda la identidad visual de la marca: logotipo, paleta de colores, tipografía, 
+      experiencia de usuario, materiales gráficos para redes y presentaciones, así como la coherencia en todos los puntos de contacto.
+    </p>
+
+    <!-- CTA para ver caso completo -->
+    <a href="/w2d-caso-estudio.html" class="btn btn-outline-light mt-3">
+      Ver caso completo →
+    </a>
+  </div>
+  
+    <!--
+    🔒 Cards de portafolio comentados temporalmente
+    <div class="container text-center mb-5">
+      <div class="row align-items-center justify-content-center">
+  
+        <div class="col-md-4 mb-4">
+          <div class="card trabalhos-card">
+            <div class="card-animation code-animation"></div>
+            <div class="card-img-container">
+              <div class="card-overlay"><h3>Code</h3></div>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Desarrollo</h5>
+              <p class="card-text">Proyectos de desarrollo front-end, back-end y full-stack utilizando tecnologías modernas.</p>
+              <a href="trabalhos.html?categoria=code" class="btn btn-primary mt-3">VER TRABAJOS</a>
+            </div>
+          </div>
+        </div>
+  
+        <div class="col-md-4 mb-4">
+          <div class="card trabalhos-card">
+            <div class="card-animation uxui-animation"></div>
+            <div class="card-img-container">
+              <div class="card-overlay"><h3>UX/UI</h3></div>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Diseño de Experiencia</h5>
+              <p class="card-text">Interfaces centradas en el usuario, wireframes, prototipos y design systems para aplicaciones y sitios web.</p>
+              <a href="trabalhos.html?categoria=uxui" class="btn btn-primary mt-3">VER TRABAJOS</a>
+            </div>
+          </div>
+        </div>
+  
+        <div class="col-md-4 mb-4">
+          <div class="card trabalhos-card">
+            <div class="card-animation design-animation"></div>
+            <div class="card-img-container">
+              <div class="card-overlay"><h3>Design</h3></div>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Arte & Motion</h5>
+              <p class="card-text">Creaciones artísticas, motion graphics, animaciones y diseño visual para diversas plataformas.</p>
+              <a href="trabalhos.html?categoria=design" class="btn btn-primary mt-3">VER TRABAJOS</a>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+    -->
+      
+      <!-- Seção de Tecnologias/Habilidades -->
+   <div class="container tech-container">
+  <div class="tech-header">
+    <h3>Brand Designer · UX/UI · Full-Stack Developer (Bootcamp 4Geeks)</h3>
+    <p class="text-white small mt-1">
+      Identidad visual, diseño de interfaces y base técnica en desarrollo web.
+    </p>
+  </div>
+
+ <div class="tech-grid">
+
+  <!-- Design -->
+  <div class="tech-item">
+    <img src="/img/photoshop.png" alt="Photoshop">
+    <span>Photoshop</span>
+  </div>
+  <div class="tech-item">
+    <img src="/img/ilustrador.png" alt="Illustrator">
+    <span>Illustrator</span>
+  </div>
+  <div class="tech-item">
+    <img src="/img/despues-de-los-efectos.png" alt="After Effects">
+    <span>After Effects</span>
+  </div>
+  <div class="tech-item">
+    <img src="/img/sala-de-iluminacion-de-photoshop.png" alt="Lightroom">
+    <span>Lightroom</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-figma"></i>
+    <span>Figma</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-brain"></i>
+    <span>IA Creativa</span>
+  </div>
+
+  <!-- Desenvolvimento Web -->
+  <div class="tech-item">
+    <i class="fab fa-html5"></i>
+    <span>HTML5</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-css3-alt"></i>
+    <span>CSS3</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-js"></i>
+    <span>JavaScript</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-react"></i>
+    <span>React.js</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-python"></i>
+    <span>Python</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-flask"></i>
+    <span>Flask</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-database"></i>
+    <span>MySQL</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-database"></i>
+    <span>SQLAlchemy</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-exchange-alt"></i>
+    <span>REST</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-plug"></i>
+    <span>APIs</span>
+  </div>
+  <div class="tech-item">
+    <i class="fab fa-bootstrap"></i>
+    <span>Bootstrap</span>
+  </div>
+  <div class="tech-item">
+    <i class="fas fa-code-branch"></i>
+    <span>Flux</span>
+  </div>
+
+  <!-- Outros -->
+  <div class="tech-item">
+    <i class="fab fa-jira"></i>
+    <span>Scrum</span>
+  </div>
+</div>
+
+  </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+      <div class="scrolling-text-right">
+        <p>CONTACTO · CONTACTO · CONTACTO · CONTACTO · CONTACTO · CONTACTO</p>
+      </div>
+    
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Nombre" required>
+        <input type="email" name="email" placeholder="Correo" required>
+        <textarea name="message" placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      
+      <div id="success-modal" class="modal hidden">
+        <div class="modal-content">
+          <p style="font-size: 2.5rem;">✅</p>
+          <p>¡Mensaje enviado con éxito!</p>
+          <button onclick="closeModal()">Cerrar</button>
+        </div>
+      </div>
+    </section>
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <div id="lightbox" class="lightbox">
+      <span class="close-lightbox">&times;</span>
+      <span class="prev-lightbox">&#10094;</span>
+      <img class="lightbox-content" id="lightbox-img">
+      <span class="next-lightbox">&#10095;</span>
+      <div class="lightbox-counter" id="lightbox-counter">1 / 7</div>
+  </div>
+</body>
+<footer>
+  <div class="container">
+      <div class="footer-content">
+          <div class="footer-info">
+              <p>&copy; 2025 Allan Roger | UX/UI Developer</p>
+          </div>
+          <div class="social-icons">
+              <a href="https://www.linkedin.com/in/allanrogerdefariasleite/" target="_blank">
+                  <img src="/img/icons8-linkedin-48-2.png" alt="LinkedIn">
+              </a>
+              <a href="https://github.com/allanrogerfl" target="_blank">
+                  <i class="fab fa-github"></i>
+              </a>
+              <!-- Adicione outros ícones de redes sociais conforme necessário -->
+          </div>
+      </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</html>
